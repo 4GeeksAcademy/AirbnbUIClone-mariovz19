@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" fill="#e5e7eb"/>
+  <g transform="translate(200,150)" text-anchor="middle" fill="#9ca3af" font-family="system-ui,sans-serif" font-size="14">
+    <rect x="-40" y="-20" width="80" height="40" rx="8" fill="#d1d5db"/>
+    <text x="0" y="5" text-anchor="middle">🏠</text>
+  </g>
+</svg>
